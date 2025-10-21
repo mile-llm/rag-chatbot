@@ -1,0 +1,17 @@
+# requirements.txt
+langchain
+langchain-community
+langchain-openai
+chromadb
+faiss-cpu
+pypdf
+arxiv
+openai
+sentence-transformers
+ragas
+deepeval
+pandas
+numpy
+python-dotenv
+gradio
+arxiv
